@@ -21,7 +21,7 @@
      :tweetCreatedAt tweet-timestamp}))
 
 (defn convert-to-events [tweet-seq tweet-transformer]
-  ;;really really tempted to use tranducers here
+  ;;really really tempted to use transducers here
   (map (comp generate-event tweet-transformer) tweet-seq))
 
 (defn create-stream [^String con-key
